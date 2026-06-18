@@ -1,0 +1,139 @@
+.carousel-section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background: #ffffff;
+}
+
+.carousel-container {
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.carousel-title {
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  color: #185fa5;
+  text-align: left;
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  display: block;
+  word-break: break-word;
+  hyphens: auto;
+}
+
+.carousel-viewport {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: linear-gradient(135deg, rgba(24, 95, 165, 0.04) 0%, rgba(55, 138, 221, 0.04) 100%);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #dce8f8;
+}
+
+.carousel-slide {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.carousel-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.carousel-arrow {
+  background: #185fa5;
+  color: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  z-index: 5;
+}
+
+.carousel-arrow:hover {
+  background: #0c44b0;
+  transform: scale(1.1);
+}
+
+.carousel-arrow:active {
+  transform: scale(0.95);
+}
+
+.carousel-counter {
+  text-align: center;
+  font-size: 14px;
+  color: #378add;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #dce8f8;
+  border: 2px solid #185fa5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.dot.active {
+  background: #185fa5;
+  transform: scale(1.25);
+}
+
+.dot:hover {
+  background: #378add;
+}
+
+@media (max-width: 768px) {
+  .carousel-section {
+    padding: 2rem 1rem;
+  }
+
+  .carousel-viewport {
+    aspect-ratio: 1;
+    gap: 0.5rem;
+  }
+
+  .carousel-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+}

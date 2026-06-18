@@ -1,0 +1,81 @@
+.toc-section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background: #ffffff;
+}
+
+.toc-content {
+  max-width: 800px;
+  width: 100%;
+  text-align: left;
+}
+
+.toc-title {
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 700;
+  color: #185fa5;
+  text-align: left;
+  margin: 0 0 3rem 0;
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 0.05em;
+  line-height: 1.05;
+  word-break: break-word;
+}
+
+.toc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.toc-list li {
+  margin: 0;
+}
+
+.toc-link {
+  display: block;
+  padding: 1rem 1.5rem;
+  color: #185fa5;
+  text-decoration: none;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: clamp(14px, 1.2vw, 18px);
+  border-left: 3px solid transparent;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid #dce8f8;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+
+.toc-link:hover {
+  border-left-color: #378add;
+  background: rgba(220, 232, 248, 0.4);
+  padding-left: 2.5rem;
+  color: #0c44b0;
+}
+
+.toc-link:active {
+  background: rgba(220, 232, 248, 0.6);
+}
+
+.toc-list li:last-child .toc-link {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .toc-section {
+    padding: 2rem 1rem;
+  }
+
+  .toc-title {
+    margin-bottom: 2rem;
+  }
+
+  .toc-link {
+    padding: 0.875rem 1rem;
+    font-size: 14px;
+  }
+}

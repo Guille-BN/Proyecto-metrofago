@@ -1,0 +1,12 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .placeholder { font-family: 'Courier New', monospace; font-size: 24px; fill: #378add; text-anchor: middle; }
+      .bg { fill: #f0f5fb; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="800" />
+  <rect x="50" y="50" width="1100" height="700" fill="none" stroke="#185fa5" stroke-width="3" />
+  <text class="placeholder" x="600" y="400">Proposal Content Placeholder</text>
+  <text class="placeholder" x="600" y="450" font-size="18">Replace with diagrams, drawings, or 3D models</text>
+</svg>
